@@ -19,7 +19,7 @@
     </PackageReference>
     <PackageReference Include="HoneyDrunk.Standards.Tests" Version="0.4.4" PrivateAssets="all" />
     <PackageReference Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
-    <PackageReference Include="Azure.Storage.Queues" Version="12.28.1" />
+    <PackageReference Include="Azure.Storage.Queues" Version="12.28.2" />
     <PackageReference Include="Azure.Core" Version="1.65.0" />
   </ItemGroup>
 
