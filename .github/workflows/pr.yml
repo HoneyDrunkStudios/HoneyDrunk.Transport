@@ -22,7 +22,7 @@ jobs:
       security-events: write  # CodeQL SARIF upload
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/pr-core.yml@main
     with:
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       configuration: 'Release'
       runs-on: 'ubuntu-latest'
       working-directory: '.'
@@ -55,7 +55,7 @@ jobs:
       pull-requests: write
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/job-sonarcloud.yml@20166f0d62b7027ad46130ec2c8f4eb652e0ffa5
     with:
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       runs-on: 'ubuntu-latest'
       working-directory: '.'
       collect-failure-findings: true
@@ -120,7 +120,7 @@ jobs:
       checks: write
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/coverage-baseline-ratchet.yml@main
     with:
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       configuration: 'Release'
       runs-on: 'ubuntu-latest'
       working-directory: '.'
