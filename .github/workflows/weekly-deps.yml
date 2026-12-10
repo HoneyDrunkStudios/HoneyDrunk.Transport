@@ -15,7 +15,7 @@ jobs:
     name: Weekly Dependencies
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/nightly-deps.yml@main
     with:
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       runs-on: 'ubuntu-latest'
       working-directory: '.'
       check-dotnet-deps: true

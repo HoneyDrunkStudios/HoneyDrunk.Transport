@@ -15,7 +15,7 @@ jobs:
     name: Nightly Security
     uses: HoneyDrunkStudios/HoneyDrunk.Actions/.github/workflows/nightly-security.yml@main
     with:
-      dotnet-version: '11.0.100'
+      dotnet-version: '11.0.101'
       runs-on: 'ubuntu-latest'
       working-directory: '.'
       enable-sast: true

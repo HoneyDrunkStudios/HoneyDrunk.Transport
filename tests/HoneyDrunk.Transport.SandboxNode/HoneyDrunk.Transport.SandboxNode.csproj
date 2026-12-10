@@ -34,10 +34,10 @@
     <PackageReference Include="HoneyDrunk.Kernel.Abstractions" Version="0.8.2" />
 
     <!-- Generic Host -->
-    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
 
     <!-- Console logging for readable output -->
-    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.1" />
   </ItemGroup>
 
 </Project>
